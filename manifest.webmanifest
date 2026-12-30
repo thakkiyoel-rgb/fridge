@@ -1,6 +1,6 @@
 {
- "name": "우리 집 냉장고",
- "short_name": "냉장고",
+ "name": "뭐해먹지",
+ "short_name": "뭐해먹지",
  "lang": "ko",
  "start_url": "./",
  "scope": "./",
